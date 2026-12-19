@@ -18,15 +18,17 @@
       <source src="color.mp4" type="video/mp4" />
     </video>
 
+    <!-- Floating / Top Download Bar (hidden when printing to PDF) -->
+
     <main class="font-jost hyphens-manual">
       <!-- Page -------------------------------------------------------------------------------------------------------->
       <section
-        class="p-3 my-auto mx-auto max-w-3xl bg-gray-100 rounded-2xl border-4 border-gray-700 sm:p-9 md:p-16 lg:mt-6 print:border-0 page print:max-w-letter print:max-h-letter print:mx-0 print:my-0 xsm:p-8 print:bg-white md:max-w-letter md:h-letter lg:h-letter"
+        class="p-3 my-auto mx-auto max-w-3xl bg-gray-100 rounded-2xl border-4 border-gray-700 sm:p-9 md:p-16 lg:mt-4 print:border-0 page print:max-w-letter print:max-h-letter print:mx-0 print:my-0 xsm:p-8 print:bg-white md:max-w-letter md:h-letter lg:h-letter"
         style="background-color: rgba(0, 0, 0, 0.644)"
       >
         <!-- Name ---------------------------------------------------------------------------------------------------->
         <header
-          class="flex justify-between items-center mb-2 w-full border-b-4 border-gray-300"
+          class="flex justify-between items-center mb-4 pb-3 w-full border-b-4 border-gray-300"
         >
           <section class="flex-1">
             <h1 class="mb-0 text-5xl font-bold text-white-700">Sayed Anowar</h1>
@@ -34,7 +36,7 @@
             <h2
               class="m-0 ml-0 text-2xl font-semibold text-white-700 leading-snugish"
             >
-              Software Developer | Unity Engine, C#
+              Software Developer | Unity Engine, C# &amp; Interactive Systems
             </h2>
             <!-- Location -->
             <div
@@ -43,6 +45,7 @@
                 flex-direction: row;
                 align-items: center;
                 gap: 8px;
+                margin-top: 4px;
               "
             >
               <h3
@@ -52,9 +55,9 @@
               </h3>
               <img src="/ro.svg" width="20" alt="Romania" class="block" />
             </div>
-
             <br />
           </section>
+
           <!-- Image Block -->
           <img
             src="./Sayed_Anowar.webp"
@@ -67,19 +70,21 @@
         <section
           class="col-gap-8 print:col-count-2 print:h-letter-col-full col-fill-balance md:col-count-2 md:h-letter-col-full"
         >
-        
           <section class="flex-col">
             <!-- Contact Information ------------------------------------------------------------------------------------->
-            <section class="pb-2 mt-4 mb-0 first:mt-0">
-              <!-- To keep in the same column --------------------------------------------------------------------------->
+            <section class="pb-2 mt-2 mb-0 first:mt-0">
               <section class="break-inside-avoid">
-                <br>
                 <section
-                  class="pb-4 mb-2 border-b-4 border-gray-300 break-inside-avoid"
+                  class="pb-4 mb-3 border-b-4 border-gray-300 break-inside-avoid"
                 >
-                  <ul class="pr-7 list-inside">
+                  <h2
+                    class="mb-2 text-xl font-black tracking-widest text-white-800 print:font-normal"
+                  >
+                    CONTACT
+                  </h2>
+                  <ul class="pr-4 list-inside">
                     <li
-                      class="mt-1 leading-normal text-white text-white-500 transition duration-100 ease-in hover:text-white-700 text-md print:"
+                      class="mt-1 leading-normal text-white-500 transition duration-100 ease-in hover:text-white-700 text-md"
                     >
                       <a
                         href="https://portfolio.sayedanowar.xyz/"
@@ -88,13 +93,13 @@
                         rel="noopener noreferrer"
                       >
                         <span
-                          class="mr-2 text-lg font-semibold text-white-700 leading-snugish"
+                          class="mr-2 text-base font-semibold text-white-700 leading-snugish"
                         >
                           Portfolio:
                         </span>
                         portfolio.sayedanowar.xyz
                         <span
-                          class="inline-block font-normal text-white text-white-500 transition duration-100 ease-in group-hover:text-white-700 print:text-white print:"
+                          class="inline-block font-normal text-white-500 transition duration-100 ease-in group-hover:text-white-700 print:text-white"
                         >
                           ↗
                         </span>
@@ -110,20 +115,20 @@
                         rel="noopener noreferrer"
                       >
                         <span
-                          class="mr-5 text-lg font-semibold text-white-700 leading-snugish"
+                          class="mr-5 text-base font-semibold text-white-700 leading-snugish"
                         >
-                          Github:
+                          GitHub:
                         </span>
-                        SayedXAn
+                        github.com/SayedXAn
                         <span
-                          class="inline-block font-normal text-white text-white-500 transition duration-100 ease-in group-hover:text-white-700 print:text-white print:"
+                          class="inline-block font-normal text-white-500 transition duration-100 ease-in group-hover:text-white-700 print:text-white"
                         >
                           ↗
                         </span>
                       </a>
                     </li>
                     <li
-                      class="mt-1 leading-normal text-white text-white-500 transition duration-100 ease-in hover:text-white-700 text-md print:"
+                      class="mt-1 leading-normal text-white-500 transition duration-100 ease-in hover:text-white-700 text-md"
                     >
                       <a
                         href="https://leetcode.com/u/SayedXAn"
@@ -132,13 +137,13 @@
                         rel="noopener noreferrer"
                       >
                         <span
-                          class="mr-2 text-lg font-semibold text-white-700 leading-snugish"
+                          class="mr-2 text-base font-semibold text-white-700 leading-snugish"
                         >
                           LeetCode:
                         </span>
                         leetcode.com/u/SayedXAn
                         <span
-                          class="inline-block font-normal text-white text-white-500 transition duration-100 ease-in group-hover:text-white-700 print:text-white print:"
+                          class="inline-block font-normal text-white-500 transition duration-100 ease-in group-hover:text-white-700 print:text-white"
                         >
                           ↗
                         </span>
@@ -154,13 +159,13 @@
                         rel="noopener noreferrer"
                       >
                         <span
-                          class="mr-2 text-lg font-semibold text-white-700 leading-snugish"
+                          class="mr-2 text-base font-semibold text-white-700 leading-snugish"
                         >
                           BeeCrowd:
                         </span>
                         judge.beecrowd.com/en/profile/352658
                         <span
-                          class="inline-block font-normal text-white text-white-500 transition duration-100 ease-in group-hover:text-white-700 print:text-white print:"
+                          class="inline-block font-normal text-white-500 transition duration-100 ease-in group-hover:text-white-700 print:text-white"
                         >
                           ↗
                         </span>
@@ -176,19 +181,18 @@
                         rel="noopener noreferrer"
                       >
                         <span
-                          class="mr-2 text-lg font-semibold text-white-700 leading-snugish"
+                          class="mr-2 text-base font-semibold text-white-700 leading-snugish"
                         >
                           LinkedIn:
                         </span>
                         linkedin.com/in/anow-sayed
                         <span
-                          class="inline-block font-normal text-white text-white-500 transition duration-100 ease-in group-hover:text-white-700 print:text-white print:"
+                          class="inline-block font-normal text-white-500 transition duration-100 ease-in group-hover:text-white-700 print:text-white"
                         >
                           ↗
                         </span>
                       </a>
                     </li>
-
                     <li
                       class="mt-1 leading-normal text-white-500 transition duration-100 ease-in hover:text-white-700 text-md"
                     >
@@ -199,7 +203,7 @@
                         rel="noopener noreferrer"
                       >
                         <span
-                          class="mr-8 text-lg font-semibold text-white-700 leading-snugish"
+                          class="mr-7 text-base font-semibold text-white-700 leading-snugish"
                         >
                           Email:
                         </span>
@@ -216,7 +220,7 @@
                     >
                       <a href="tel:+40735997639">
                         <span
-                          class="mr-5 text-lg font-semibold text-white-700 leading-snugish"
+                          class="mr-5 text-base font-semibold text-white-700 leading-snugish"
                         >
                           Phone:
                         </span>
@@ -228,48 +232,55 @@
               </section>
             </section>
 
-            <!--Summary ---------------------------------------------------------------------------------------------------------->
+            <!-- Summary ---------------------------------------------------------------------------------------------------------->
             <section
-              class="pb-2 pb-4 mt-0 border-b-4 border-gray-300 first:mt-0"
+              class="pb-4 mt-0 mb-3 border-b-4 border-gray-300 first:mt-0"
             >
-              <!-- To keep in the same column -->
               <section class="break-inside-avoid">
                 <h2
                   class="mb-2 text-xl font-black tracking-widest text-white-800 print:font-normal"
                 >
                   SUMMARY
                 </h2>
-
-                <section class="mb-2 break-inside-avoid">
+                <section class="mb-1 break-inside-avoid">
                   <p
                     class="mt-2 font-semibold leading-normal text-white-700 text-md"
                   >
                     Software developer with 6 years of professional experience
-                    building interactive applications and digital experiences.
-                    Specialised in Unity and C#, with hands-on experience across
-                    2D/3D development, AR/VR, computer vision, API integration
-                    and Python-based tools. I enjoy turning ideas and technical
-                    requirements into reliable, user-focused software. Currently
-                    pursuing an M.Sc. in Cyber-Physical Systems at the Technical
-                    University of Cluj-Napoca.
+                    building interactive applications, real-time installations,
+                    and digital experiences. Specialised in Unity Engine and C#,
+                    with hands-on experience across 2D/3D development, AR/VR/MR,
+                    computer vision, multi-display projection mapping, API
+                    integration, and Python-based automation tools.
+                  </p>
+                  <p
+                    class="mt-2 font-semibold leading-normal text-white-700 text-md"
+                  >
+                    Adept at bridging software engineering with physical
+                    hardware including sensors, microcontrollers, and dual-GPU
+                    display pipelines—to turn complex technical requirements
+                    into reliable, user-focused systems. Currently pursuing an
+                    M.Sc. in Cyber-Physical Systems at the Technical University
+                    of Cluj-Napoca.
                   </p>
                 </section>
               </section>
             </section>
 
-            <!--Education -------------------------------------------------------------------------------------------------------->
+            <!-- Education -------------------------------------------------------------------------------------------------------->
             <section
-              class="pb-2 pb-4 mt-4 border-b-4 border-gray-300 first:mt-0 break-inside-avoid"
+              class="pb-4 mt-3 mb-3 border-b-4 border-gray-300 first:mt-0 break-inside-avoid"
             >
-              <!-- To keep in the same column -->
               <section class="break-inside-avoid">
                 <h2
                   class="mb-2 text-xl font-black tracking-widest text-white-800 print:font-normal"
                 >
                   EDUCATION
                 </h2>
-                <!-- school --------------------------------------------------------------------------->
-                <section class="pb-4 mt-4 mb-4 border-b-2 break-inside-avoid">
+                <!-- school 1 -->
+                <section
+                  class="pb-3 mt-2 mb-3 border-b-2 border-gray-500 break-inside-avoid"
+                >
                   <header>
                     <h3
                       class="flex-grow text-lg font-semibold text-white-700 leading-snugish"
@@ -281,9 +292,15 @@
                       (Expected 2028)
                     </p>
                   </header>
+                  <p class="mt-1 text-normal text-white-500 leading-snugish">
+                    Focus: Embedded Systems, IoT Architectures, Intelligent
+                    Control, and Real-Time Interactive Systems.
+                  </p>
+                  <br />
                 </section>
 
-                <section>
+                <!-- school 2 -->
+                <section class="break-inside-avoid">
                   <header>
                     <h3
                       class="flex-grow text-lg font-semibold text-white-700 leading-snugish"
@@ -294,192 +311,249 @@
                       2020 | B.Sc. in Computer Science &amp; Engineering
                     </p>
                   </header>
+                  <p class="mt-1 text-normal text-white-500 leading-snugish">
+                    Core Coursework: Data Structures &amp; Algorithms,
+                    Object-Oriented Programming, Computer Graphics, Operating
+                    Systems, and Database Management.
+                  </p>
                 </section>
-
-                <!--school 2--------------------------------------------------------------------------------------------->
               </section>
             </section>
 
-            <!--Begin Skills ----------------------------------------------------------------------------------------------------->
+            <!-- Languages ----------------------------------------------------------------------------------------------------->
             <section
-              class="pb-6 mt-0 mb-4 border-b-4 border-gray-300 first:mt-0 break-inside-avoid"
+              class="pb-3 mt-0 mb-3 border-b-4 border-gray-300 first:mt-0 break-inside-avoid"
             >
-              <!-- To keep in the same column -->
-               <br>
+              <h2
+                class="mb-2 text-xl font-black tracking-widest text-white-800 print:font-normal"
+              >
+                LANGUAGES
+              </h2>
+              <ul class="text-white-700 text-md leading-snugish">
+                <li>
+                  <span class="font-semibold">English:</span> Proficient (IELTS
+                  7.5)
+                </li>
+                <li><span class="font-semibold">Bengali:</span> Native</li>
+                <li><span class="font-semibold">Romanian:</span> Learning</li>
+              </ul>
+              <br />
+            </section>
+
+            <!-- Skills ----------------------------------------------------------------------------------------------------->
+            <section
+              class="pb-4 mt-0 mb-3 border-b-4 border-gray-300 first:mt-0 break-inside-avoid"
+            >
               <section class="break-inside-avoid">
                 <h2
                   class="mb-2 text-xl font-black tracking-widest text-white-800 print:font-normal"
                 >
                   SKILLS
                 </h2>
-                <section class="mb-0 break-inside-avoid">
-                  <section class="mt-1 last:pb-1">
-                    <ul
-                      class="flex flex-wrap -mb-1 font-bold leading-relaxed text-md -mr-1.6"
-                    >
-                      <li
-                        class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
-                      >
-                        C#
-                      </li>
-                      <li
-                        class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
-                      >
-                        Unity
-                      </li>
-                      <li
-                        class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
-                      >
-                        Python
-                      </li>
-                      <li
-                        class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
-                      >
-                        C/C++
-                      </li>
-                      <li
-                        class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
-                      >
-                        2D/3D Development
-                      </li>
-                      <li
-                        class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
-                      >
-                        AR/VR/MR
-                      </li>
-                      <li
-                        class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
-                      >
-                        Computer Vision
-                      </li>
-                      <li
-                        class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
-                      >
-                        JavaScript
-                      </li>
-                      <li
-                        class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
-                      >
-                        HTML
-                      </li>
-                      <li
-                        class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
-                      >
-                        Arduino/ESP32
-                      </li>
-                      <li
-                        class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
-                      >
-                        IOT
-                      </li>
-                      <li
-                        class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
-                      >
-                        Construct 3
-                      </li>
-                      <li
-                        class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
-                      >
-                        Hardware System Design and Integration
-                      </li>
-                    </ul>
-                  </section>
-                </section>
-              </section>
-            </section>
-
-            <!--Experience ------------------------------------------------------------------------------------------------------>
-            <section
-              class="pb-2 pb-4 mt-4 border-b-4 border-gray-300 first:mt-0"
-            >
-              <!-- To keep in the same column ------------------------------------------------------------------------->
-              <section class="break-inside-avoid">
-                <h2
-                  class="mb-2 text-xl font-black tracking-widest text-white-800 print:font-normal"
-                >
-                  EXPERIENCE
-                </h2>
-                <!--Job 1-->
-                <section>
-                  <header>
-                    <h1
-                      class="font-bold text-white-800 text-md leading-snugish"
-                    >
-                      Experience Engineer
-                    </h1>
-                    <a
-                      href="https://singularitybd.com/"
-                      class="group"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <span
-                        class="mr-2 text-lg font-semibold text-white-700 leading-snugish"
-                      >
-                        Singularity Limited
-                      </span>
-                    </a>
-                    <h1
-                      class="font-bold text-white-800 text-md leading-snugish"
-                    >
-                      October 2020 &ndash; December 2026
-                    </h1>
-                  </header>
+                <section class="mb-2 break-inside-avoid">
                   <ul
-                    class="pl-3 mt-2 font-normal text-white-700 text-md leading-snugish"
+                    class="flex flex-wrap -mb-1 font-bold leading-relaxed text-normal -mr-1.6"
                   >
-                    <li>
-                      <span
-                        class="text-white-500 transform -translate-y-px select-none"
-                        >&rsaquo;</span
-                      >
-                      Designed and developed interactive software experiences
-                      for corporate and social events, using Unity and C# to
-                      deliver engaging 2D/3D applications and real-time
-                      installations.
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      C#
                     </li>
-                    <li>
-                      <span
-                        class="text-white-500 transform -translate-y-px select-none"
-                        >&rsaquo;</span
-                      >
-                      Worked on projects involving Augmented Reality (AR),
-                      Virtual Reality (VR), Mixed Reality (MR), human-computer
-                      interaction (HCI), holographic technologies and game
-                      development.
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      Unity Engine
                     </li>
-                    <li>
-                      <span
-                        class="text-white-500 transform -translate-y-px select-none"
-                        >&rsaquo;</span
-                      >
-                      Integrated Unity applications with external services,
-                      APIs, image-processing workflows and connected hardware;
-                      also developed supporting tools using Python.
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      Python
                     </li>
-                    <li>
-                      <span
-                        class="text-white-500 transform -translate-y-px select-none"
-                        >&rsaquo;</span
-                      >
-                      Contributed to projects involving computer vision, machine
-                      learning and Internet of Things (IoT), exploring practical
-                      ways to apply emerging technologies.
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      C / C++
                     </li>
-                    <li>
-                      <span
-                        class="text-white-500 transform -translate-y-px select-none"
-                        >&rsaquo;</span
-                      >
-                      Worked across solution design, prototyping, implementation
-                      and problem-solving to turn project requirements into
-                      functional interactive experiences.
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      JavaScript
+                    </li>
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      HTML / CSS
+                    </li>
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      Construct 3
+                    </li>
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      2D/3D Development
+                    </li>
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      AR / VR / MR (XR Toolkit)
+                    </li>
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      Computer Vision
+                    </li>
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      Arduino / ESP32
+                    </li>
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      IoT Integration
+                    </li>
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      Projection Mapping
+                    </li>
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      REST APIs &amp; WebSockets
+                    </li>
+                    <li
+                      class="p-1.5 mb-1 leading-relaxed text-white bg-gray-800 mr-1.6 print:bg-white print:border-inset"
+                    >
+                      Hardware System Design
                     </li>
                   </ul>
                 </section>
               </section>
             </section>
 
+            <!-- Experience ------------------------------------------------------------------------------------------------------>
+            <section
+              class="pb-4 mt-2 mb-3 border-b-4 border-gray-300 first:mt-0"
+            >
+              <section class="break-inside-avoid">
+                <h2
+                  class="mb-2 text-xl font-black tracking-widest text-white-800 print:font-normal"
+                >
+                  EXPERIENCE
+                </h2>
+                <!-- Job 1 -->
+                <section>
+                  <header>
+                    <h3
+                      class="font-bold text-white-800 text-lg leading-snugish"
+                    >
+                      Experience Engineer
+                    </h3>
+                    <a
+                      href="https://singularitybd.com/"
+                      class="group"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <div
+                        style="
+                          display: flex;
+                          flex-direction: row;
+                          align-items: center;
+                          gap: 4px;
+                          margin-top: 4px;
+                        "
+                      >
+                        <span
+                          class="font-normal text-white-800 text-lg leading-snugish"
+                        >
+                          Singularity Limited
+                        </span>
+                        <span
+                          class="font-thin text-white-800 text-lg leading-snugish"
+                        >
+                          <img
+                            src="/singularity.webp"
+                            width="30"
+                            alt="External Link"
+                          />
+                      </div>
+                    </a>
+                    <p
+                      class="class="font-normal text-white-800 text-lg leading-snugish"
+                    >
+                      October 2020 &ndash; December 2026 | Dhaka, Bangladesh
+                    </p>
+                  </header>
+                  <ul
+                    class="pl-3 mt-2 font-normal text-white-700 text-md leading-snugish space-y-1.5"
+                  >
+                    <li>
+                      <span
+                        class="text-white-500 transform -translate-y-px select-none"
+                        >&rsaquo;</span
+                      >
+                      Architected and delivered interactive software experiences
+                      for high-profile corporate and social events using Unity
+                      and C#, spanning real-time 2D/3D applications, kiosks, and
+                      multi-projector installations.
+                    </li>
+                    <li>
+                      <span
+                        class="text-white-500 transform -translate-y-px select-none"
+                        >&rsaquo;</span
+                      >
+                      Engineered immersive solutions across Augmented Reality
+                      (AR), Virtual Reality (VR), Mixed Reality (MR),
+                      human-computer interaction (HCI), holographic displays,
+                      and custom game mechanics.
+                    </li>
+                    <li>
+                      <span
+                        class="text-white-500 transform -translate-y-px select-none"
+                        >&rsaquo;</span
+                      >
+                      Integrated Unity applications with external REST APIs,
+                      real-time image-processing pipelines, and connected
+                      hardware (Arduino/ESP32, sensors); built supporting
+                      automation and utility scripts in Python.
+                    </li>
+                    <li>
+                      <span
+                        class="text-white-500 transform -translate-y-px select-none"
+                        >&rsaquo;</span
+                      >
+                      Collaborated across solution design, rapid prototyping,
+                      on-site troubleshooting, and final deployment to meet
+                      tight live-event deadlines.
+                    </li>
+                  </ul>
+                </section>
+              </section>
+            </section>
+            <br />
+            <a
+                  id="downloadBtn"
+                  href="Sayed Anowar - Resume.pdf"
+                  download="Sayed Anowar - Resume.pdf"
+                >
+                  <button
+                    style="
+                      padding: 10px 18px;
+                      border: none;
+                      border-radius: 8px;
+                      background-color: #ffffff;
+                      color: rgb(0, 0, 0);
+                      font-size: 14px;
+                      cursor: pointer;
+                    "
+                  >
+                    Download Resume
+                  </button>
+                </a>
             <!-- end inner column (flex-col) -->
           </section>
           <!-- end columns (col-gap-8) -->
